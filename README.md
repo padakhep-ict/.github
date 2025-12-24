@@ -29,15 +29,14 @@ The ICT Division drives **digital innovation** and **efficiency** at Padakhep. C
 | Feedback Portal | Collect and manage user feedback | Django API, Laravel, MySQL | Jan 2025 |
 | Career Portal | Job posting and application management | Django, PostgreSQL | Feb 2025 |
 | OnePadakhep Tour Management | Manage tours and bookings for staff & stakeholders | Django API, Laravel, Vue.js, MySQL | Mar 2025 |
-| OnePadakhep Ticketing | Manage Ticket for staff & stakeholders | Django API, Laravel, Vue.js, MySQL | January 2026 |
-| OnePadakhep Visitor Management | Manage Visitor and Appointment for staff & stakeholders | Django API, Laravel, Vue.js, MySQL | January 2026 |
 | Website & Server Management | Company website hosted on-premises & cloud (AWS, Azure) | PHP, Laravel, Linux, AWS, Azure | May 2025 |
 
 ### ⏳ Pending
 
 | Project | Description | Tech/Tools | Expected |
 |---------|-------------|------------|---------|
-| Support Ticketing System | Internal ticketing and issue tracking | Django API, PostgreSQL | Nov 2025 |
+| Support Ticketing System | Internal ticketing and issue tracking | Django API, PostgreSQL | Jan 2026 |
+|  Visitor Management |Manage Ticket for staff & stakeholders | Django API, PostgreSQL | Jan 2026 |
 | VPAT & WCAG 2.2 Compliance | Website accessibility compliance | Manual Audit & Tools | Dec 2025 |
 | Dashboard & Analytics | Real-time reporting & analytics | Django, React, PostgreSQL | Jan 2026 |
 
