@@ -36,8 +36,8 @@ The ICT Division drives **digital innovation** and **efficiency** at Padakhep. C
 
 | Project | Description | Tech/Tools | Expected |
 |---------|-------------|------------|---------|
-| VPAT & WCAG 2.2 Compliance | Website accessibility compliance | Manual Audit & Tools | Dec 2025 |
-| Dashboard & Analytics | Real-time reporting & analytics | Django, React, PostgreSQL | Jan 2026 |
+| VPAT & WCAG 2.2 Compliance | Website accessibility compliance | Manual Audit & Tools | Dec 2026 |
+| Dashboard & Analytics | Real-time reporting & analytics | Django, React, PostgreSQL | Dec 2026 |
 
 ---
 
