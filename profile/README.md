@@ -18,6 +18,29 @@ The ICT Division drives **digital innovation** and **efficiency** at Padakhep. C
 
 ---
 
+## Contents
+
+| Code | Module | Key Tables |
+|------|--------|------------|
+| SH | Shared | offices, employees, users, roles, permissions, lookup_values, attachments, notifications, audit_logs |
+| WF | Workflow | approver_positions, workflow_definitions, workflow_nodes, workflow_instances, workflow_actions |
+| RQ | Requisition | requisition_types, requisitions, requisition_items, ict_recommendations |
+| BE | Budget & Expense | fiscal_years, budgets, budget_allocations, expenses, fa_payment_handoffs |
+| GH | Guest Hosting | guest_types, guest_type_rates, pidm_menus, guest_hosting_requests |
+| DM | Daily Meal Management | employee_meal_days, meal_requisitions, catering_orders, meal_day_summaries |
+| ME | Meeting & Event Management | meeting_rooms, meeting_events, room_bookings, event_checklist_items |
+| OA | OA Pool Management | office_assistants, oa_assignments, oa_absences, oa_reallocation_requests |
+| RM | Office Repair & Maintenance | urgency_levels, repair_requests, repair_assignments, repair_status_logs |
+| FA | Centralized Fixed Asset | asset_categories, assets, asset_transfers, depreciation_runs, land_records, mobile_sims, office_leases |
+| IN | Inventory & Stock | items, stock_balances, stock_movements, stock_issues, inventory_period_balances |
+| FL | Fleet & Vehicle | vehicles, drivers, vehicle_requisitions, trips, fuel_logs, vehicle_maintenance_logs, vehicle_gps_positions |
+| PR | Procurement & Committee | vendors, procurement_orders, vendor_bills, policy_documents, procurement_committees |
+| TA | Travel & Accommodation | approved_hotels, travel_requests, travel_allowance_rates, travel_claims |
+| BI | Bulk Import | import_record_types, import_batches, import_batch_rows, import_row_errors |
+| RP | Reporting | report_definitions, scheduled_reports, monthly_operation_reports |
+
+---
+
 ## Projects
 
 ### ✅ Completed
